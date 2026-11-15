@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "fara-native-checkpoint-integrity",
+  "original_repository": "microsoft/fara",
+  "legacy_sources": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/data/assessment-candidate-batches/2026-10-23-11.json"
+  ],
+  "title": "Reject task-mismatched checkpoint resume",
+  "work_state": "DELIVERED",
+  "next_action": "No engineering or outreach while owner_control is PAUSE; no maintenance commitment",
+  "source_revision": "a675d6d61c41c47ae87bacefeab22caad18e3e84",
+  "native_evidence": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/fara/resume-task-identity.patch"
+  ],
+  "work_branches": [],
+  "external_prs": [
+    "https://github.com/microsoft/fara/pull/96"
+  ],
+  "last_event_id": null
+}
